@@ -1,6 +1,8 @@
 <template>
   <div id="app">
     <Navbar />
+    <h1></h1>
+    <router-link to="/ai-support"></router-link>
     <router-view />
     <Footer />
   </div>
